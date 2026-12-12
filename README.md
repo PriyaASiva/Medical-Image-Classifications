@@ -1,3 +1,11 @@
+## License
+
+© 2026 Priya Arumugam. All rights reserved.
+
+This repository is shared for portfolio viewing only. You may read the code,
+but please do not copy, modify, or reuse it without my written permission.
+
+
 # Operating-point and subgroup evaluation for medical image classifiers
 
 Evaluation step of my M.Sc. thesis at TU Munich on **de-biasing breast cancer classification**
